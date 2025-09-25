@@ -1,0 +1,26 @@
+# Fichiers et dossiers à ignorer lors de la construction Docker
+.git
+.gitignore
+README.md
+.env.example
+.env*
+.pytest_cache
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+.Python
+env
+pip-log.txt
+pip-delete-this-directory.txt
+.tox
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.log
+.DS_Store
+.vscode
+.idea
