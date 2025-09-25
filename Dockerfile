@@ -34,4 +34,5 @@ RUN useradd --create-home --shell /bin/bash app
 USER app
 
 # Commande par défaut
-CMD ["python", "-m", "app.receiver_message"]
+#CMD ["python", "-m", "app.receiver_message"]
+CMD ["gunicorn", "--bind", "0.0.0.0:3001", "--worker-class", "eventlet", "-w", "1", "app.main:app"]
